@@ -1,6 +1,7 @@
 import React, { useState, useEffect } from 'react';
 import { X, Sparkles, Calendar, MessageCircle, Copy, Check, Gift } from 'lucide-react';
 import { AnalyticsEvents } from '../utils/analytics';
+import { BOOKING_URL } from '../data/booking';
 
 export default function FirstVisitModal() {
   const [isOpen, setIsOpen] = useState(false);
@@ -39,7 +40,6 @@ export default function FirstVisitModal() {
 
   if (!isOpen) return null;
 
-  const freshaUrl = "https://www.fresha.com/a/maja-beauty-bar-dubai-m1m-building-al-meydan-d8xwkzcg?utm_source=ig&utm_medium=social&utm_content=link_in_bio";
   const waPromoUrl = `https://wa.me/971509964626?text=${encodeURIComponent("Hi Maja Beauty Bar, I'd like to book my first visit and claim 20% OFF with code FIRST20. Could you please share the next available times?")}`;
 
   return (
@@ -124,14 +124,14 @@ export default function FirstVisitModal() {
             </a>
 
             <a
-              href={freshaUrl}
+              href={BOOKING_URL}
               target="_blank"
               rel="noopener noreferrer"
               onClick={handleClose}
               className="w-full py-3.5 px-5 rounded-full text-xs font-medium uppercase tracking-wider bg-white hover:bg-[#F3E4DB] text-[#3A1E1E] border border-[#B97A86]/30 flex items-center justify-center gap-2 shadow-sm transition-all"
             >
               <Calendar className="w-3.5 h-3.5 text-[#7B2E3A]" />
-              <span>Book Online on Fresha</span>
+              <span>Book Online on Cami</span>
             </a>
           </div>
 

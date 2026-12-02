@@ -1,8 +1,8 @@
 import React from 'react';
 import { Calendar, MessageCircle, ArrowRight, Sparkles } from 'lucide-react';
+import { BOOKING_URL } from '../data/booking';
 
 export default function CtaSection() {
-  const freshaUrl = "https://www.fresha.com/a/maja-beauty-bar-dubai-al-meydan-road-m1m-building-nad-al-sheba-1-nsc10s67";
   const waUrl = "https://wa.me/971509964626?text=Hi%20Maja%20Beauty%20Bar%2C%20I'm%20ready%20for%20my%20Maja%20moment%21%20I'd%20like%20to%20book%20an%20appointment.";
 
   return (
@@ -35,13 +35,13 @@ export default function CtaSection() {
         <div className="mt-10 flex flex-col sm:flex-row items-center justify-center gap-4 sm:gap-6">
           
           <a
-            href={freshaUrl}
+            href={BOOKING_URL}
             target="_blank"
             rel="noopener noreferrer"
             className="btn-luminous w-full sm:w-auto px-9 py-4 rounded-full text-sm font-medium uppercase tracking-wider flex items-center justify-center gap-3 shadow-2xl group text-white"
           >
             <Calendar className="w-4 h-4 text-white" />
-            <span>Book Online on Fresha</span>
+            <span>Book Online on Cami</span>
             <ArrowRight className="w-4 h-4 text-white group-hover:translate-x-1 transition-transform" />
           </a>
 

@@ -1,3 +1,5 @@
+import { BOOKING_URL } from '../data/booking';
+
 /**
  * Unified Analytics & Pixel Integration for Maja Beauty Bar
  * Supports:
@@ -18,7 +20,7 @@ export function initGA(customId = null) {
 
   if (typeof window === 'undefined') return;
 
-  // Setup click listeners for high-intent conversions (Fresha, WhatsApp, Instagram, Calls)
+  // Setup click listeners for high-intent conversions (Cami, WhatsApp, Instagram, Calls)
   setupAutomaticConversionTracking();
 
   if (!measurementId) {
@@ -75,13 +77,13 @@ function setupAutomaticConversionTracking() {
     const href = targetLink.href.toLowerCase();
     const linkText = (targetLink.innerText || targetLink.getAttribute('aria-label') || '').trim();
 
-    // 1. Fresha Appointment Bookings -> InitiateCheckout
-    if (href.includes('fresha.com')) {
+    // 1. Cami Appointment Bookings -> InitiateCheckout
+    if (targetLink.href === BOOKING_URL) {
       // Google Analytics 4
       trackEvent('begin_checkout', {
         event_category: 'booking',
         event_label: linkText || 'Book Online',
-        booking_partner: 'Fresha',
+        booking_partner: 'Cami',
         destination_url: targetLink.href,
       });
 
@@ -90,13 +92,13 @@ function setupAutomaticConversionTracking() {
         window.fbq('track', 'InitiateCheckout', {
           content_name: 'Salon Appointment',
           content_category: 'Booking',
-          partner: 'Fresha',
+          partner: 'Cami',
           currency: 'AED',
         });
       }
 
       if (import.meta.env.DEV) {
-        console.log('[Analytics] Tracked Fresha Booking click (InitiateCheckout)');
+        console.log('[Analytics] Tracked Cami Booking click (InitiateCheckout)');
       }
       return;
     }
@@ -213,13 +215,13 @@ export function trackEvent(eventName, eventParams = {}) {
  * High-Level Conversion Event Helpers for Maja Beauty Bar
  */
 export const AnalyticsEvents = {
-  // Appointment / Fresha Booking Clicks
+  // Appointment / Cami Booking Clicks
   trackBookingClick: (source = 'unknown', serviceName = null) => {
     trackEvent('begin_checkout', {
       event_category: 'booking',
       event_label: source,
       service_name: serviceName,
-      booking_partner: 'Fresha',
+      booking_partner: 'Cami',
     });
 
     if (typeof window.fbq === 'function') {

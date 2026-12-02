@@ -13,12 +13,11 @@ import {
   Activity,
   Feather
 } from 'lucide-react';
+import { BOOKING_URL } from '../data/booking';
 
 export default function ServicesPage({ initialCategory = 'all', onSelectCategory }) {
   const [activeCategory, setActiveCategory] = useState(initialCategory || 'all');
   const [searchQuery, setSearchQuery] = useState('');
-
-  const freshaUrl = "https://www.fresha.com/a/maja-beauty-bar-dubai-m1m-building-al-meydan-d8xwkzcg?utm_source=ig&utm_medium=social&utm_content=link_in_bio";
 
   // Keep state synchronized with prop updates from navbar or URL changes
   useEffect(() => {
@@ -225,17 +224,17 @@ export default function ServicesPage({ initialCategory = 'all', onSelectCategory
                   Ready for your next appointment ?
                 </h3>
                 <p className="text-base sm:text-lg text-[#F3E4DB]/90 font-light">
-                  Book on Fresha or message us on whatsapp
+                  Book on Cami or message us on whatsapp
                 </p>
                 <div className="pt-4 flex flex-col sm:flex-row items-center justify-center gap-4">
                   <a
-                    href={freshaUrl}
+                    href={BOOKING_URL}
                     target="_blank"
                     rel="noopener noreferrer"
                     className="btn-luminous w-full sm:w-auto px-8 py-3.5 rounded-full text-xs font-medium uppercase tracking-wider flex items-center justify-center gap-2 shadow-lg text-white"
                   >
                     <Calendar className="w-4 h-4 text-white" />
-                    <span>Book on Fresha</span>
+                    <span>Book on Cami</span>
                   </a>
                   <a
                     href="https://wa.me/971509964626"
@@ -467,17 +466,17 @@ export default function ServicesPage({ initialCategory = 'all', onSelectCategory
                   Ready for your next appointment ?
                 </h3>
                 <p className="text-base sm:text-lg text-[#F3E4DB]/90 font-light">
-                  Book on Fresha or message us on whatsapp
+                  Book on Cami or message us on whatsapp
                 </p>
                 <div className="pt-4 flex flex-col sm:flex-row items-center justify-center gap-4">
                   <a
-                    href={freshaUrl}
+                    href={BOOKING_URL}
                     target="_blank"
                     rel="noopener noreferrer"
                     className="btn-luminous w-full sm:w-auto px-8 py-3.5 rounded-full text-xs font-medium uppercase tracking-wider flex items-center justify-center gap-2 shadow-lg text-white"
                   >
                     <Calendar className="w-4 h-4 text-white" />
-                    <span>Book on Fresha</span>
+                    <span>Book on Cami</span>
                   </a>
                   <a
                     href="https://wa.me/971509964626"

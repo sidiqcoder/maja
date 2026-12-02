@@ -13,6 +13,7 @@ import {
   Users,
   Briefcase
 } from 'lucide-react';
+import { BOOKING_URL } from '../data/booking';
 
 export default function Navbar({ activePage, setActivePage, selectedCategory, setSelectedCategory, aboutTab = 'about', onNavigate }) {
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
@@ -43,7 +44,6 @@ export default function Navbar({ activePage, setActivePage, selectedCategory, se
     setMobileMenuOpen(false);
   };
 
-  const freshaUrl = "https://www.fresha.com/a/maja-beauty-bar-dubai-m1m-building-al-meydan-d8xwkzcg?utm_source=ig&utm_medium=social&utm_content=link_in_bio";
   const igUrl = "https://www.instagram.com/majabeauty.ae";
 
   return (
@@ -245,9 +245,9 @@ export default function Navbar({ activePage, setActivePage, selectedCategory, se
               <Instagram className="w-4 h-4" />
             </a>
 
-            {/* Book Now (Fresha) in Signature Maja Wine */}
+            {/* Book Now (Cami) in Signature Maja Wine */}
             <a
-              href={freshaUrl}
+              href={BOOKING_URL}
               target="_blank"
               rel="noopener noreferrer"
               className="btn-luminous px-5 py-2.5 rounded-full text-xs font-medium uppercase tracking-wider flex items-center gap-2 shadow-md hover:scale-105 transition-all"
@@ -366,13 +366,13 @@ export default function Navbar({ activePage, setActivePage, selectedCategory, se
 
           <div className="pt-4 border-t border-[#B97A86]/20 flex flex-col gap-3">
             <a
-              href={freshaUrl}
+              href={BOOKING_URL}
               target="_blank"
               rel="noopener noreferrer"
               className="btn-luminous w-full py-3 rounded-full text-center text-sm font-medium uppercase tracking-wider flex items-center justify-center gap-2"
             >
               <Calendar className="w-4 h-4 text-[#F7CEC2]" />
-              <span>Book on Fresha</span>
+              <span>Book on Cami</span>
             </a>
             <a
               href="https://wa.me/971509964626"

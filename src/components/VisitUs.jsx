@@ -1,10 +1,10 @@
 import React from 'react';
 import { MapPin, Phone, Clock, MessageCircle, ExternalLink, Navigation, Calendar, ArrowRight } from 'lucide-react';
+import { BOOKING_URL } from '../data/booking';
 
 export default function VisitUs() {
   // Google Map Search query for Maja Beauty Bar Dubai
   const googleMapsUrl = "https://www.google.com/maps/search/?api=1&query=Maja+Beauty+Bar+Al+Meydan+Road+Dubai";
-  const freshaUrl = "https://www.fresha.com/a/maja-beauty-bar-dubai-m1m-building-al-meydan-d8xwkzcg?utm_source=ig&utm_medium=social&utm_content=link_in_bio";
   const waUrl = "https://wa.me/971509964626?text=Hi%20Maja%20Beauty%20Bar%2C%20I'd%20like%20to%20book%20an%20appointment.";
 
   return (
@@ -44,7 +44,7 @@ export default function VisitUs() {
           {/* Quick Dual Action Buttons */}
           <div className="mt-3 flex flex-col sm:flex-row items-center justify-center gap-2.5 max-w-md mx-auto">
             <a
-              href={freshaUrl}
+              href={BOOKING_URL}
               target="_blank"
               rel="noopener noreferrer"
               className="btn-luminous w-full sm:w-auto px-5 py-2 rounded-full text-xs font-medium uppercase tracking-wider flex items-center justify-center gap-2 shadow-2xl group text-white"

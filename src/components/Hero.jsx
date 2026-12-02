@@ -1,8 +1,8 @@
 import React from 'react';
 import { Calendar, MessageCircle, ArrowRight } from 'lucide-react';
+import { BOOKING_URL } from '../data/booking';
 
 export default function Hero({ onExploreServices }) {
-  const freshaUrl = "https://www.fresha.com/a/maja-beauty-bar-dubai-m1m-building-al-meydan-d8xwkzcg?utm_source=ig&utm_medium=social&utm_content=link_in_bio";
   const waUrl = "https://wa.me/971509964626?text=Hi%20Maja%20Beauty%20Bar%2C%20I'd%20like%20to%20book%20an%20appointment.";
 
   return (
@@ -52,9 +52,9 @@ export default function Hero({ onExploreServices }) {
         {/* Call to Actions (Bright, shimmering luminous movement button) */}
         <div className="mt-6 sm:mt-8 flex flex-col sm:flex-row items-center justify-center gap-3 sm:gap-4 w-full max-w-md">
           
-          {/* Primary Book on Fresha (Bright Luminous CTA with Movement) */}
+          {/* Primary Book on Cami (Bright Luminous CTA with Movement) */}
           <a
-            href={freshaUrl}
+            href={BOOKING_URL}
             target="_blank"
             rel="noopener noreferrer"
             className="btn-luminous w-full sm:w-auto px-8 py-3.5 rounded-full text-xs sm:text-sm font-medium uppercase tracking-wider flex items-center justify-center gap-2.5 shadow-2xl group text-white"
